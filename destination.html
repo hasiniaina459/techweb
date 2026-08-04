@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>madtravel - destinations</title>
+    <link rel="stylesheet" href="deststyle.css">
+</head>
+<body>
+  <header>
+    <a href="project.html">&#10094;&nbsp;&nbsp;accueil</a>
+  </header>
+  <p class="first">Voici nos destinations pour ce mois-ci :</p>
+
+  <div class="ville">
+    <!-- Page 1 -->
+    <div class="arrondissement">
+      <section>
+        <div class="dest">
+          <a href="ampefy.html">
+            <img src="jpg/c3.jpg" alt="Ampefy">
+            <div class="quartier">
+              <h2>Ampefy</h2>
+              <p>Partez en voyage au cœur d'une biodiversité unique et de patrimoines historiques.</p>
+            </div>
+          </a>
+        </div>
+        <div class="dest">
+          <a href="mantasoa.html">
+            <img src="Mantasoa/lac Mantasoa .jpeg" alt="Mantasoa">
+            <div class="quartier">
+              <h2>Mantasoa</h2>
+              <p>Découvrez les diverses histoires que cache ce lieu à travers ses nombreux sites historiques.</p>
+            </div>
+          </a>
+        </div>
+        <div class="dest">
+          <a href="tulear.html">
+            <img src="tulear/tulear.jpg" alt="Mantasoa">
+            <div class="quartier">
+              <h2>Tulear</h2>
+              <p>Profitez du soleil, des plages de sable blanc et des récifs coralliens de cette ville du sud-ouest malgache.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <!-- Page 2 -->
+    <div class="arrondissement">
+      <section>
+        <div class="dest">
+          <a href="bemaraha.html">
+            <img src="jpg/bemaraha3.jpg" alt="Tsingy du Bemaraha">
+            <div class="quartier">
+              <h2>Tsingy du Bemaraha</h2>
+              <p>Explorez les formations rocheuses spectaculaires et la nature sauvage du Tsingy du Bemaraha.</p>
+            </div>
+          </a>
+        </div>
+        <div class="dest">
+          <a href="morondava.html">
+            <img src="morondava/allée.jpg" alt="Mantasoa">
+            <div class="quartier">
+              <h2>Morondava</h2>
+              <p>Admirez la célèbre Allée des Baobabs et détendez-vous sur les plages baignées par le canal du Mozambique.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- Pagination controls -->
+  <div class="pagination">
+    <button class="prev" onclick="moveSlide(-1)" aria-label="Page précédente">&#10094;</button>
+    <div class="dots-container">
+      <span class="dot" onclick="currentSlide(1)" aria-label="Page 1"></span>
+      <span class="dot" onclick="currentSlide(2)" aria-label="Page 2"></span>
+    </div>
+    <button class="next" onclick="moveSlide(1)" aria-label="Page suivante">&#10095;</button>
+  </div>
+
+  <script src="destapp.js"></script>
+</body>
+</html>

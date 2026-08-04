@@ -1,0 +1,112 @@
+:root{
+    --navy: #112e81;
+    --indigo: #4647ae;
+    --blue: #4382df;
+    --skyblue: #aaccd6;
+    --cream: #f4f8fa;
+}
+*{
+    box-sizing: border-box;
+}
+header{
+    background-color: rgba(17, 46, 129, 0.35);
+    width: 100%;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.363);
+    display: flex;
+    justify-content: flex-start;
+}
+.retour a{
+    color: var(--cream);
+    text-decoration: none;
+    cursor: pointer;
+    padding: 10px;
+    display: inline-block;
+}
+.retour a:hover{
+    color: var(--skyblue);
+}
+.container{
+    border: 1px solid var(--navy);
+    border-radius: 5px;
+    background-color: var(--indigo);
+    color: var(--cream);
+    padding: 3% 5%;
+    position: relative;
+    margin: auto;
+    width: 360px;
+    max-width: 92%;
+}
+section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    align-items: center;
+}
+h1{
+    margin-top: 1%;
+    margin-bottom: 3%;
+    text-align: center;
+}
+input[type="text"]{
+    width: 100%;
+    padding: 6px;
+    border-radius: 4px;
+    border: 2px solid transparent;
+    box-sizing: border-box;
+}
+input.invalid{
+    border: 2px solid #ff5252;
+    background-color: #fff0f0;
+}
+.error{
+    display: block;
+    color: #ffd6d6;
+    background-color: rgba(255, 82, 82, 0.15);
+    font-size: 12px;
+    margin-top: 4px;
+    min-height: 14px;
+}
+button{
+    padding: 8px 16px;
+    border-radius: 4px;
+    border: none;
+    background-color: var(--blue);
+    color: var(--cream);
+    cursor: pointer;
+}
+button:hover{
+    background-color: var(--skyblue);
+    color: var(--navy);
+}
+body{
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(45deg, var(--navy), var(--indigo), var(--blue));
+    background-size: 300% 300%;
+    animation: gradientAnimation 12s ease infinite;
+}
+.popup {
+    display: none;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    font-size: 16px;
+}
+@keyframes gradientAnimation {
+    0%   {background-position: 0% 50%;}
+    50%  {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+@media(max-width:390px) {
+    section{
+        grid-template-columns: 1fr;
+    }
+    .container{
+        width: 92%;
+    }
+}

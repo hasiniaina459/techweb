@@ -1,0 +1,27 @@
+BEGIN TRY
+
+BEGIN TRAN;
+
+-- CreateTable
+CREATE TABLE [dbo].[inscriptions] (
+    [id] INT NOT NULL IDENTITY(1,1),
+    [nom] NVARCHAR(100) NOT NULL,
+    [prenom] NVARCHAR(100) NOT NULL,
+    [adresse] NVARCHAR(255) NOT NULL,
+    [destination] NVARCHAR(100) NOT NULL,
+    [createdAt] DATETIME2 NOT NULL CONSTRAINT [inscriptions_createdAt_df] DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT [inscriptions_pkey] PRIMARY KEY CLUSTERED ([id])
+);
+
+COMMIT TRAN;
+
+END TRY
+BEGIN CATCH
+
+IF @@TRANCOUNT > 0
+BEGIN
+    ROLLBACK TRAN;
+END;
+THROW
+
+END CATCH

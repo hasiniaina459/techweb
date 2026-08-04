@@ -1,0 +1,236 @@
+/*MADTRAVEL — palette : #201028 3F1853 642484 EAD7F4 FFFFFF */
+
+@font-face {
+    font-family: "Le Murmure";
+    src: url("le-murmure.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --navy: navy;
+    /* fond profond            */
+    --indigo: indigo;
+    /* accent principal        */
+    --blue: blue;
+    /* accent secondaire       */
+    --skyblue: skyblue;
+    /* accent vif / CTA        */
+    --cream: whitesmoke;
+    /* texte clair sur fond sombre */
+
+    --font-display: "Le Murmure", "Playfair Display", serif;
+    --font-body: "Jost", "Segoe UI", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--navy);
+    color: var(--cream);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Header / navigation*/
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: var(--navy);
+    border-bottom: 2px solid rgba(244, 248, 250, 0.12);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.1rem 1.75rem;
+    position: relative;
+}
+
+nav h1 {
+    font-family: var(--font-display);
+    font-size: 1.9rem;
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    color: var(--skyblue);
+}
+
+nav .menu#navbarmenu {
+    display: flex;
+    align-items: center;
+    gap: 2.25rem;
+}
+
+nav .menu#navbarmenu a {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 0.95rem;
+    letter-spacing: 0.03em;
+    text-transform: lowercase;
+    position: relative;
+    padding-bottom: 4px;
+}
+
+nav .menu#navbarmenu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background-color: var(--skyblue);
+    transition: width 0.3s ease;
+}
+
+nav .menu#navbarmenu a:hover::after {
+    width: 100%;
+}
+
+button#menu {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--cream);
+    font-size: 1.75rem;
+    cursor: pointer;
+    line-height: 1;
+}
+
+/*    Hero */
+
+body>h1 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(3rem, 9vw, 6.5rem);
+    text-align: center;
+    text-transform: capitalize;
+    color: var(--cream);
+    margin: 3.5rem 0 1.5rem;
+    letter-spacing: 0.02em;
+}
+
+section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.75rem 5rem;
+}
+
+.text {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto 3rem;
+    color: var(--cream);
+    opacity: 0.85;
+    font-size: 1.05rem;
+}
+
+/*    Galerie "decouvrir"*/
+
+.decouvrir {
+    position: relative;
+}
+
+.decouvrir a {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.decouvrir .gallery-title {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    color: var(--skyblue);
+    text-align: center;
+    text-transform: lowercase;
+    letter-spacing: 0.05em;
+}
+
+.decouvrir hr {
+    border: none;
+    height: 2px;
+    width: 60px;
+    margin: 0.6rem auto 2rem;
+    background-color: var(--blue);
+}
+
+.decouvrir .gallery-strip {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    height: 340px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.decouvrir .gallery-strip img {
+    width: 60px;
+    height: 100% !important;
+    object-fit: cover;
+    border-radius: 8px;
+    filter: grayscale(35%) brightness(0.85);
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.decouvrir .gallery-strip img:hover {
+    transform: scale(1.1);
+    filter: grayscale(0%) brightness(1);
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--navy);
+    color: var(--skyblue);
+}
+
+/*    Responsive — menu mobile */
+
+@media (max-width: 768px) {
+    button#menu {
+        display: block;
+    }
+
+    nav .menu#navbarmenu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        background-color: var(--indigo);
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.35s ease;
+    }
+
+    nav .menu#navbarmenu.open {
+        max-height: 300px;
+    }
+
+    nav .menu#navbarmenu a {
+        width: 100%;
+        padding: 1rem 1.75rem;
+        border-bottom: 1px solid rgba(244, 248, 250, 0.12);
+    }
+
+    .decouvrir a {
+        height: 220px;
+        margin-left: 0;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+    }
+}

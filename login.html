@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>madtravel - inscription</title>
+   <link rel="stylesheet" href="hell.css">
+</head>
+<body>
+   <header>
+      <div class="retour">
+         <a href="project.html">&#10094;   accueil</a>
+      </div>
+   </header>
+   <br><br><br><br>
+   <div class="container">
+      <h1>MADTRAVEL</h1>
+      <hr>
+      <section>
+         <div>
+            <label for="nom">Nom</label>
+         </div>
+         <div>
+            <input type="text" id="nom" name="nom"
+                  pattern="^[A-Za-zÀ-ÖØ-öø-ÿ' -]{2,50}$"
+                  placeholder="Rakoto"
+                  title="2 à 50 lettres, sans chiffres ni caractères spéciaux">
+            <span class="error" id="err-nom"></span>
+         </div>
+      </section>
+      <br>
+      <section>
+         <div>
+            <label for="prenom">Prénom</label>
+         </div>
+         <div>
+            <input type="text" id="prenom" name="prenom"
+                  pattern="^[A-Za-zÀ-ÖØ-öø-ÿ' -]{2,50}$"
+                  placeholder="Hery"
+                  title="2 à 50 lettres, sans chiffres ni caractères spéciaux">
+            <span class="error" id="err-prenom"></span>
+         </div>
+      </section>
+      <br>
+      <section>
+         <div>
+            <label for="adresse">Adresse e-mail</label>
+         </div>
+         <div>
+            <input type="text" id="adresse" name="adresse"
+                  pattern="^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$"
+                  placeholder="name@gmail.com"
+                  title="Adresse e-mail valide, ex. name@gmail.com">
+            <span class="error" id="err-adresse"></span>
+         </div>
+      </section>
+      <br>
+      <section>
+         <div>
+            <label for="destination">Destination</label>
+         </div>
+         <div>
+            <input type="text" id="destination" name="destination"
+                  pattern="^[A-Za-zÀ-ÖØ-öø-ÿ' -]{2,50}$"
+                  placeholder="mantasoa"
+                  title="2 à 50 lettres, sans chiffres ni caractères spéciaux">
+            <span class="error" id="err-destination"></span>
+         </div>
+      </section>
+      <br>
+      <section>
+         <div></div>
+         <div>
+            <button onclick="showPopup()">S'inscrire</button>
+            <div id="popup" class="popup">
+               Inscription réussie ! Bienvenue.
+            </div>
+         </div>
+      </section>
+   </div>
+   <script src="make.js"></script>
+</body>
+</html>

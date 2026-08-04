@@ -1,0 +1,19 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlserver"
+}
+
+model Inscription {
+  id          Int      @id @default(autoincrement())
+  nom         String   @db.NVarChar(100)
+  prenom      String   @db.NVarChar(100)
+  adresse     String   @db.NVarChar(255)
+  destination String   @db.NVarChar(100)
+  createdAt   DateTime @default(now())
+
+  @@map("inscriptions")
+}

@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gallery photo</title>
+    <link rel="stylesheet" href="vostyle.css">
+</head>
+<body>
+    <header>
+        <div class="retour">
+           <a href="project.html">&#10094;   accueil</a>
+        </div></header>
+        <br><br><br><br><br><br>
+<div class="carousel-container">
+    <div class="carousel-slide">
+        <div class="carousel-item">
+       <img src="jpg/bemaraha4.jpg" alt="Voyage au tsingy du bemaraha" >
+        <div class="carousel-caption">
+                <h2> voyage au tsingy du bemaraha</h2>
+                <p>traversez des lieux remplis en histoires au  tsingy  de bemaraha.</p>
+            </div>
+        </div>
+        <div class="carousel-item">
+             <img src="jpg/c1.jpg" alt="Voyage à ampefy">
+        <div class="carousel-caption">
+             <h2> voyage à ampefy</h2>
+           <p>Découvrez les merveilles naturels d'ampefy.</p>
+         </div>
+        </div>
+        <div class="carousel-item">
+            <img src="jpg/bemaraha.jpg" alt="Voyage à morondava">
+            <div class="carousel-caption">
+                <h2>Voyage à morondava</h2>
+                <p>Visitez la ville de morondava</p>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="ampefy/lac2.jpg" alt="Voyage à morondava">
+            <div class="carousel-caption">
+                <h2>Voyage au lac Itasy</h2>
+                <p>profitez d'un lieu propice à la detente</p>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="Mantasoa/lac Mantasoa .jpeg" alt="Voyage à morondava">
+            <div class="carousel-caption">
+                <h2>Voyage à mantasoa</h2>
+                <p>detentez-vous dans ce cadre paisible.</p>
+            </div>
+        </div><div class="carousel-item">
+            <img src="jpg/b2.jpg" alt="Voyage à morondava">
+            <div class="carousel-caption">
+                <h2>Voyage à sainte marie</h2>
+                <p>echapez-vous des vos trains de vie quotidienne lors du festival de baleine.</p>
+            </div>
+        </div>
+    </div>
+    <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+    <button class="next" onclick="moveSlide(1)">&#10095;</button>
+    <div class="dots-container">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+        <span class="dot" onclick="currentSlide(4)"></span>
+        <span class="dot" onclick="currentSlide(5)"></span>
+        <span class="dot" onclick="currentSlide(6)"></span>
+    </div>
+</div>
+</body>
+<script src="app.js"></script>
+</html>
